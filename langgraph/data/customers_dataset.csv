@@ -1,0 +1,101 @@
+customer_id,name,dob,id_number,address,nationality,occupation,income,pep_flag
+C001,Jennifer Blankenship,1951-05-17,411-33-7290,"4945 Dillon Meadow, Kaylafurt, WV 80900",GN,Hydrologist,194588.88,False
+C002,Brenda Jacobs,1973-08-29,748-65-4903,"PSC 8684, Box 7840, APO AE 14150",GT,Industrial buyer,59140.2,False
+C003,Natasha Spears,1981-05-23,613-86-2681,"41689 Johnny Canyon, South Ryanhaven, WA 21485",KN,Customer service manager,74221.71,False
+C004,James Anderson,2003-10-07,392-78-3964,"049 Robert Curve Apt. 422, Guerreromouth, KS 51868",MG,Holiday representative,137563.21,False
+C005,Jacob Leonard,1956-03-17,015-93-4073,"09073 Taylor Knolls Suite 947, Rogersport, ND 88683",SD,Museum/gallery exhibitions officer,190692.16,True
+C006,Jose Brown,1962-02-17,017-15-8860,"886 David Spur Apt. 550, Reginaport, NH 12554",RW,Higher education lecturer,67257.42,True
+C007,James Perez,1994-05-24,813-28-0265,"57977 Eric Lodge Apt. 121, West Ryan, AK 71090",SB,Occupational therapist,139371.1,False
+C008,Kelly Hamilton,1981-03-28,823-85-9277,"811 Warren Gardens Suite 191, Maxton, UT 51387",MD,"Horticulturist, amenity",145321.82,False
+C009,Justin Cummings,1966-10-09,023-90-2616,"03407 Roberts Views Suite 982, Gregoryfurt, WV 06414",MV,Research scientist (physical sciences),75694.92,False
+C010,Frederick Cruz,1982-09-21,407-13-0205,"58886 Ramos Cliff, Lake Jamie, AR 33421",HT,Careers adviser,163402.39,False
+C011,Jessica Frederick DVM,1975-05-23,750-44-9360,"5283 Williams Trace Suite 845, Port Johnburgh, NH 39382",NZ,"Sales professional, IT",190337.76,True
+C012,Natalie Burnett,1980-04-17,880-73-5115,"86972 Solomon Wall, West Meghan, SC 85709",BJ,Patent attorney,68377.44,False
+C013,Maria Harris,1966-11-14,465-88-3606,"89287 Devin Run, Danielmouth, MN 79449",OM,Trade union research officer,117085.35,False
+C014,Danielle Lee,1972-12-03,167-76-7582,"6555 Tanya Crescent Suite 830, South John, KY 49918",GM,Musician,62544.97,True
+C015,Jennifer Johnston,2004-01-03,481-95-2909,"603 Morgan Key Apt. 109, Bethanyshire, TN 46791",AM,Merchant navy officer,144539.67,True
+C016,Christopher Lawson,1998-02-27,112-12-7682,"6123 Cameron Parkway Apt. 931, Jasminview, MO 30696",HR,Legal secretary,153202.31,False
+C017,Edward Mcdaniel,1950-01-18,807-19-1957,"53764 Campbell Turnpike, Mirandatown, MS 91269",ST,Mental health nurse,64225.03,False
+C018,Theresa Lopez,2001-04-02,640-02-0706,"5150 Jason Crossroad Apt. 905, Janehaven, IA 95130",IN,Recycling officer,56947.44,True
+C019,Angel White,1961-12-12,422-23-0497,"75334 Tyler Walk, Sullivanport, CT 92502",LC,"Production assistant, radio",83780.91,True
+C020,Matthew Martin,1991-10-30,454-32-4359,"879 Gregory Fall Suite 667, Lake Christyberg, WV 04610",BS,Administrator,126490.76,False
+C021,Bonnie Wilson,1975-03-04,586-98-3595,"03309 John Mountains Apt. 712, Lake Steven, IN 52303",GR,Special educational needs teacher,136810.02,False
+C022,Andrew Crosby,1963-10-15,875-70-9023,"456 Jones Wall, Frankfurt, MS 38370",EG,"Scientist, forensic",153281.03,True
+C023,Laura Neal,1971-08-03,704-48-5913,"3382 Anna Lodge, Smithview, VA 10767",DZ,Health service manager,48165.02,True
+C024,Tracy Lopez,1979-05-19,333-08-1069,"87330 Gamble Fork, South James, UT 30456",DM,Counsellor,94661.23,True
+C025,Jeffrey Matthews,2001-07-02,150-38-4331,"963 Moore Mountains, Scottfort, TN 21718",ZW,Holiday representative,80278.15,True
+C026,Mary King,1965-07-29,151-72-4687,"5328 Frank Corners, Collinsland, PA 36459",TR,Commercial horticulturist,82514.86,False
+C027,Zachary Odonnell,1999-01-27,473-49-0355,"70561 Joshua Street, Lake Lisafurt, WY 67997",SO,Race relations officer,89121.75,False
+C028,Kelly Baker,1994-05-16,287-53-4293,"95353 Nolan Parkway Apt. 880, North Davidshire, NM 96686",SI,Trade mark attorney,121928.34,False
+C029,Colleen Good,1998-05-26,049-46-5868,"514 Rodgers Fort, East Christopherbury, AZ 80980",SA,"Buyer, industrial",36248.88,True
+C030,Brian Estes,1982-10-19,755-55-0143,"1004 George Plain Suite 063, Susantown, IA 91299",MG,Herbalist,56809.88,True
+C031,Daniel Lane,1950-12-18,271-13-5523,"52880 Reid Stravenue, North Danielport, DE 49851",TZ,Professor Emeritus,189738.02,True
+C032,Gregory Brandt,1979-04-29,107-23-2107,"23605 Blake Spurs, West Nicole, ME 22691",ID,Merchant navy officer,98181.99,False
+C033,Ricardo Reynolds,2001-08-11,017-04-9805,"0988 Katie Key, Theresaview, VT 02932",KE,Charity fundraiser,33742.03,True
+C034,Adam Johnson,1965-04-03,198-50-0808,"741 Arnold Run Suite 195, Briggsmouth, LA 00967",TD,Editorial assistant,152374.08,False
+C035,Tracy Anderson,1996-05-30,342-04-1190,"8417 Shaun Green Apt. 469, Brittanyburgh, KY 84051",TJ,Graphic designer,172117.88,True
+C036,Jimmy Castaneda,1965-11-09,143-09-9361,"8789 Roberson Turnpike Apt. 728, Ramostown, HI 56853",FJ,"Runner, broadcasting/film/video",122698.65,False
+C037,Michelle Koch,1956-11-28,186-73-7897,"5661 Crystal Port Apt. 255, Rodgerstown, DC 56781",MU,Cartographer,120068.06,True
+C038,Sarah Downs,1976-12-14,361-66-1105,"617 Jasmine Fork Suite 695, Sharonton, ID 03430",ET,Mental health nurse,126879.72,False
+C039,James Johnson,2000-11-17,768-09-5634,"63713 Amanda Field, Port Brandon, CT 05883",CD,Higher education careers adviser,178156.55,True
+C040,Rachel King,2003-11-02,421-72-8273,"59523 Nichols Burg Suite 489, New Cindytown, NC 87954",LY,Media planner,191674.98,True
+C041,Dakota Rivera,1953-03-20,786-01-8992,"88308 Kelly Brooks, Millerfort, DE 93627",BN,"Librarian, academic",58130.0,False
+C042,Thomas Wood,1975-03-01,083-83-9675,"496 Emily Road Suite 976, Sampsontown, ME 83333",MV,Glass blower/designer,158672.41,True
+C043,Jacqueline Hunter,1997-05-21,660-12-9111,"8306 Angelica Trace, South Jeremy, SC 34213",JO,Metallurgist,61624.82,False
+C044,Elizabeth Steele,1957-02-14,823-44-3708,"35894 Perez Mountains, Lisamouth, WI 41087",CI,Secretary/administrator,172244.62,False
+C045,Keith Ingram,1969-01-01,282-87-7357,"677 Dustin Mall, Port Jasonberg, NE 76487",MC,Chemical engineer,35001.85,False
+C046,Steven Taylor,2004-08-25,068-95-3633,"06718 Scott Light Apt. 213, Port Jessica, MI 72294",SZ,"Optician, dispensing",169211.36,True
+C047,Michael Lopez,1957-10-24,133-86-8526,"4163 Kirk Ways, South Matthew, PA 62820",MX,"Programmer, applications",87719.42,False
+C048,Andre King,1956-03-06,305-13-0212,"5247 Henderson Glens, South Jonathan, ND 31954",AM,"Designer, blown glass/stained glass",172613.8,True
+C049,Sara Pope,1992-11-15,134-54-0648,"6743 Nelson Mews Suite 193, South Kathryn, MD 58168",BG,"Horticulturist, commercial",30363.29,False
+C050,Christian Fischer,1962-03-23,106-33-4865,"827 Davis Ridge Apt. 268, Jamesbury, MN 49405",AU,Exhibition designer,56904.13,False
+C051,Jordan Riddle,1970-10-11,054-57-6787,"6765 Jason Route Apt. 193, New Pamelamouth, CA 99307",SV,Purchasing manager,68118.18,False
+C052,Sandra Lawrence,1959-03-02,123-83-0063,"352 Dixon Track, Powerschester, VA 76182",MC,Camera operator,73652.59,False
+C053,Robert Bates,1983-05-19,865-37-6638,"7574 Joseph Rest Suite 685, Maryport, TN 65668",GE,International aid/development worker,29251.03,False
+C054,Pamela Burton,1952-10-11,692-59-2768,"PSC 8269, Box 1457, APO AE 81946",KN,Furniture designer,89839.7,True
+C055,Breanna Gordon,1965-07-02,295-99-8518,"PSC 4728, Box 8218, APO AP 26090",DM,Public house manager,146107.41,False
+C056,Michael Whitehead,1971-07-12,404-77-4439,"845 Tammy Rapid Suite 344, Romerochester, MO 99819",QA,Architectural technologist,150420.23,True
+C057,Christian Collins,1994-06-13,047-24-8903,"98345 Williams Branch Apt. 131, New Thomasland, MO 61349",MN,Wellsite geologist,118210.29,False
+C058,Christopher Campos,1979-04-17,186-47-9106,"1748 Davis Mall, Lake Meganburgh, AZ 95006",SA,"Scientist, research (medical)",184053.55,False
+C059,Beth Galvan,1966-11-29,819-31-7167,"60999 Soto Corner Apt. 801, Youngshire, NE 63769",OM,Animal nutritionist,58390.49,True
+C060,Sherri Buck,2007-04-28,213-66-7873,"424 Anderson Stream, Lake Nicholasbury, FL 78069",TJ,Gaffer,53802.69,True
+C061,Nancy Fox DVM,2003-05-24,675-02-6798,"5094 Smith Green, North Natalieville, MD 11827",LV,Mechanical engineer,117765.17,False
+C062,Amber Edwards,2001-06-12,158-12-1410,"512 Cooper Drive Apt. 368, West Georgechester, NY 93725",LU,Research scientist (medical),119562.04,False
+C063,William Lynch,1995-09-21,710-55-1984,"46818 Lawson Haven Suite 894, Jenkinsport, KS 43113",CH,Film/video editor,132520.29,False
+C064,Michelle Hall,1976-02-02,816-13-4158,"098 Phillip Glen, North Meganmouth, MN 11829",CL,Chiropodist,158794.86,True
+C065,Jeremy Hicks,1981-12-28,411-58-6830,"661 Elizabeth Unions, Williamport, PA 71670",PK,Web designer,97101.03,True
+C066,Dennis Johnson,1988-07-08,853-44-2384,"Unit 6544 Box 3229, DPO AE 39175",JP,"Engineer, energy",187718.56,True
+C067,Juan Thornton,1996-05-26,640-93-0395,"993 Edward Harbor Apt. 984, New Loriport, WA 10674",DK,Veterinary surgeon,92043.56,True
+C068,Ashley Rivera,1950-01-08,016-31-5098,"11867 Elizabeth Prairie, Cameronmouth, AL 82608",SD,Retail merchandiser,46184.12,False
+C069,Jason Richards,1970-09-05,131-77-6012,"628 West Lane, Johntown, NY 43367",SK,Mudlogger,49721.37,True
+C070,Morgan Chase,1994-09-21,037-12-6822,"540 Cole Point Suite 062, Seanburgh, IN 95918",CZ,"Surveyor, building",37001.9,False
+C071,Matthew Jones,1959-08-25,521-53-6124,"17133 Katie Mall, Trevorstad, CO 69153",MU,Research scientist (physical sciences),103883.44,True
+C072,Ashley Henderson,1959-10-04,029-52-3595,"4823 Gloria View Apt. 991, Lake Aaron, KS 38640",BT,"Sound technician, broadcasting/film/video",76990.33,True
+C073,Robyn Hernandez,1970-01-18,749-68-4404,"USCGC Mann, FPO AE 01337",TM,"Designer, jewellery",55225.58,False
+C074,Bryan Harris,1951-11-16,250-27-9063,"PSC 8457, Box 6562, APO AP 45792",AM,Occupational psychologist,131111.85,False
+C075,Eric White,1955-02-27,757-50-9731,"80695 Bennett Bridge Suite 439, Carmenside, IL 21305",PA,"Librarian, public",175509.53,False
+C076,Jimmy Brown,2005-05-20,671-62-1807,"527 Susan Road Apt. 130, Hicksport, NC 60672",UA,Chief Technology Officer,194041.56,False
+C077,Stephen Lowery,1960-03-06,127-38-1787,"32777 Kelly Landing Apt. 420, Bryanton, NY 97901",MN,Learning mentor,168216.26,False
+C078,April Cox,2003-09-13,575-08-2850,"7244 Mark Mountain Apt. 375, Wrightchester, VT 79945",HU,Geoscientist,48460.54,True
+C079,Kelly Faulkner,1973-05-30,464-09-0567,"Unit 1631 Box 8729, DPO AP 50311",BO,Air cabin crew,58532.05,False
+C080,Joyce Moses,1961-12-09,349-04-8729,"USNV Grant, FPO AA 14144",PS,Theatre manager,121767.82,True
+C081,Jeffery Lee,1953-11-06,163-29-3177,"8039 David Lakes Suite 675, East Andrewton, HI 09133",PT,Psychiatric nurse,127613.23,False
+C082,Linda Wheeler,1970-05-27,545-34-6570,"83486 Martinez Islands Apt. 067, North Laura, NJ 23234",MH,Advertising account executive,61627.82,False
+C083,Gregory Reed,1985-03-20,704-55-4674,"811 Aaron Alley Apt. 311, Jesusbury, NE 48557",NE,"Psychotherapist, child",99076.69,False
+C084,Catherine Browning,1984-08-21,266-96-6558,"8446 Wilson Parks Suite 365, East Megan, NY 49376",ER,Mining engineer,69866.77,True
+C085,Gregory Kennedy,1967-12-10,596-48-4304,"PSC 3667, Box 8338, APO AE 08366",US,Midwife,156650.72,True
+C086,Bradley Berg,1972-06-11,461-63-8166,"8658 Krueger Oval Suite 558, Joshuafort, HI 19333",AF,"Administrator, Civil Service",181398.34,False
+C087,Morgan Snyder,1959-07-06,693-91-7540,"8400 Gregory Inlet, South Bianca, HI 75225",KR,Copy,177871.16,False
+C088,Brenda Benson,1988-10-24,482-63-7704,"13831 Parks Coves Apt. 105, Spencerberg, IA 78228",GQ,Barrister,93288.33,True
+C089,Donna Jones,1980-05-17,729-37-4920,"785 Robert Way, North Jimmyfort, VA 10729",UY,Geographical information systems officer,175028.39,True
+C090,Jeffrey Stevenson,1986-09-04,795-94-5455,"034 Christopher Spring Suite 139, Juanview, AL 44333",SR,Public house manager,192038.89,False
+C091,Mrs. Jessica Silva,1980-02-22,857-62-4268,"216 Austin Cliffs, Porterhaven, CT 27343",TJ,Pharmacologist,121196.85,True
+C092,Sara Floyd,1955-10-21,655-22-1603,"243 Dylan Flats, Lake Angela, NJ 44362",CY,Comptroller,39271.66,True
+C093,Angela Jones,1974-01-10,201-35-6283,"7827 Howell Dale, Lopezfurt, SD 20186",FR,"Psychologist, forensic",103259.95,True
+C094,Gerald Davis,1980-04-11,093-72-8177,"29375 Gomez Common Suite 414, Gibsonton, MT 36523",KP,Solicitor,100000.03,False
+C095,Kyle Howard,2000-10-03,316-90-6019,"394 Russo Rapids, Lake Jennifer, TN 38891",PH,Sports therapist,64636.62,True
+C096,Emily Figueroa,1994-06-12,332-13-0097,"565 Smith Creek Suite 535, Barbaraside, MO 48508",ST,Freight forwarder,119577.87,False
+C097,James Kelly,1970-09-13,002-56-8529,"2649 Nelson Freeway Suite 729, East Donald, MA 98977",SM,Sports administrator,127689.76,True
+C098,Jason Serrano,2003-10-04,550-89-9945,"88791 Micheal Cape Apt. 196, Michaelfort, WI 05515",AL,Comptroller,105448.47,True
+C099,Christine James,1992-07-26,140-84-2012,"USNV Jenkins, FPO AP 64788",SC,Technical sales engineer,103541.79,True
+C100,Drew Barker,1968-02-15,777-02-1342,"0346 Toni Springs Apt. 891, East Christophermouth, OR 41848",PK,Call centre manager,101910.09,True

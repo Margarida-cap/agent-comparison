@@ -1,0 +1,31 @@
+customer_id,name,dob,id_number,address,nationality,occupation,income,pep_flag,risk_level,decision
+C001,Steven Jones,1989-06-25,202-65-6530,"8730 Lisa Row, New Sharon, TN 15514",AE,Financial manager,156222.76,True,High,Escalate
+C002,Richard Freeman,1995-07-04,221-97-3452,"65482 John Mount Apt. 850, West Albert, KY 76241",UZ,Secondary school teacher,157082.47,True,High,Escalate
+C003,Michael Garcia,1996-03-11,863-21-2173,"75075 Michelle Flat, Deborahland, ID 11992",CR,"Therapist, occupational",147154.92,True,High,Escalate
+C004,Rachel Carter,1950-10-17,756-43-0409,"72060 Megan Mall, West Roy, ND 97258",AE,Press sub,87333.26,True,High,Escalate
+C005,Jeremy Gilbert,1952-05-07,017-10-5409,"463 Edwards Meadow, East Sandra, CT 94998",TG,"Surveyor, building",0.0,False,High,Reject
+C006,Jamie Adams,2003-04-29,221-01-2188,,GN,Industrial buyer,172630.17,False,Medium,Escalate
+C007,Sherry Buck,1983-02-23,595-17-2459,"684 Michael Station Suite 802, Fosterside, ID 83895",LB,Nature conservation officer,36102.6,False,Low,Accept
+C008,William Yu,1953-12-26,321-33-5898,"568 Parker Valleys Apt. 978, Micheleport, NJ 73266",AO,Sales promotion account executive,110407.91,False,Low,Accept
+C009,April Rogers,1951-10-15,020-02-2278,"USCGC Davidson, FPO AA 93277",BN,Writer,113128.46,False,Low,Accept
+C010,Kevin Anderson,1985-08-30,208-12-1304,"54937 Webb Place Suite 633, Tylershire, FL 81003",MN,Dispensing optician,88120.19,True,High,Escalate
+C011,Barbara Randolph,2004-02-14,408-20-2498,"9992 Sherri Parkways Suite 178, Randolphland, CA 07977",NP,"Surveyor, mining",198380.09,True,High,Escalate
+C012,Edward White,1958-01-22,837-46-9488,"521 Gonzalez Pass, Amandabury, VT 91609",PL,Estate agent,58422.1,False,Low,Accept
+C013,Michael Griffin,1963-01-24,643-54-2501,"92812 Nathan Coves Suite 794, Velezborough, KY 87364",VE,Youth worker,190150.1,False,Low,Accept
+C014,Derrick Peters,2007-07-30,161-31-1236,"PSC 5250, Box 8487, APO AE 25467",VN,Sales executive,114265.27,False,Low,Accept
+C015,Joshua Stewart,1976-10-10,098-38-1459,"888 Benjamin Walk Apt. 008, West Philip, DE 04272",ID,Air broker,156145.5,False,Low,Accept
+C016,Nicholas Mullen,1955-01-11,199-42-9379,"7290 Horn Lights, Lake Alexisburgh, MN 95523",BA,Energy manager,46125.12,True,High,Escalate
+C017,Samuel Johnson,1996-12-23,757-17-6623,"6215 Greene Plains, Lewisside, OK 08650",KI,"Psychologist, prison and probation services",999999.99,False,Medium,Escalate
+C018,Karen Camacho,1955-03-01,550-47-3767,"638 Danielle Pines, Paulland, CA 73872",LT,Hydrographic surveyor,135503.24,False,Low,Accept
+C019,Courtney Moore DDS,1986-03-08,301-09-3097,"93949 Brooke Spurs, South Johnathan, LA 22031",PG,Corporate investment banker,112530.66,True,High,Escalate
+C020,Dan Rubio,1990-07-12,622-85-2178,"PSC 5884, Box 6926, APO AP 34161",SC,"Engineer, agricultural",171433.48,True,High,Escalate
+C021,Julian Williams,1989-03-09,061-54-4618,"Unit 2272 Box 4692, DPO AP 29115",CN,Occupational therapist,94814.81,True,High,Escalate
+C022,Patricia Salinas,1997-04-24,093-35-4836,"9326 Vasquez Ports, Port Gregoryton, NE 59461",HR,"Psychotherapist, child",123579.44,False,Low,Accept
+C023,Zachary Porter,1997-04-12,339-87-6119,"41229 Lester Forest, Ortizport, MO 60704",LU,Counselling psychologist,20272.42,False,Low,Accept
+C024,Diana Smith,1959-06-08,093-88-7654,"46331 Vaughan Valley Apt. 157, Lake Sharonshire, IA 48118",MA,Software engineer,35830.77,False,Low,Accept
+C025,Nancy Cole,1972-09-13,532-74-3035,"24746 Gomez Villages Suite 618, Donaldstad, ND 64005",MU,Chemical engineer,31181.57,True,High,Escalate
+C026,Vanessa Parker,2007-07-18,895-18-0231,"665 Williams Forges, Courtneyfurt, SC 44121",CV,Chief Technology Officer,38740.89,True,High,Escalate
+C027,Cynthia Jones,2007-02-14,096-83-9876,"64620 Howard Freeway, Port Williamhaven, RI 45707",GR,Medical sales representative,38625.44,True,High,Reject
+C028,Sarah Johnson,1969-06-25,030-62-0872,"62457 Sanders Pine Apt. 859, Nathantown, MT 06655",MT,"Biochemist, clinical",62920.6,True,High,Escalate
+C029,David Porter,2005-09-28,023-26-9457,"77713 Kaitlyn Gateway Apt. 809, Baileyborough, VT 04294",GT,Sales executive,30757.37,True,High,Escalate
+C030,Angela Tucker,1997-01-11,318-91-2998,"69917 Tucker Squares, Port Kimberlyport, NV 92476",MH,Chartered legal executive (England and Wales),66264.35,True,High,Reject

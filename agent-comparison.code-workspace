@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "langgraph"
+		},
+		{
+			"path": "aws-strands"
+		},
+		{
+			"path": "google-adk"
+		}
+	],
+	"settings": {}
+}

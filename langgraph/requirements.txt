@@ -1,0 +1,28 @@
+# Core dependencies
+# fastapi
+# uvicorn
+pydantic
+
+# MCP
+mcp[cli]
+uv
+
+# Database
+# psycopg2
+# asyncpg
+# sqlalchemy
+
+# # CORS and HTTP
+# starlette
+# httpx
+
+
+langchain
+langchain[openai]
+langgraph
+langgraph-cli[inmem]
+langgraph-sdk
+langsmith
+langchain-mcp-adapters
+openevals
+langchain_community

@@ -1,0 +1,10 @@
+google-adk
+litellm
+# langchain
+# langchain-community
+
+
+mcp[cli]
+uv
+
+google-cloud-firestore

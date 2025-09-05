@@ -1,0 +1,25 @@
+# Core dependencies
+fastapi
+uvicorn
+pydantic
+python-dotenv
+
+# AWS and Strands
+strands-agents # Update this version if needed
+strands-agents-tools  # Update this version if needed
+strands-agents[a2a]
+strands-agents-builder
+mcp[cli]
+uv
+
+# LLM
+openai
+
+# CORS and HTTP
+starlette
+httpx
+
+# Database
+psycopg2
+asyncpg
+sqlalchemy

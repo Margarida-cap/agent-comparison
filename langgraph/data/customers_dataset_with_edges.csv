@@ -1,0 +1,101 @@
+customer_id,name,dob,id_number,address,nationality,occupation,income,pep_flag
+C001,Christopher Mullins,1981-02-15,142-85-3089,"14236 Scott Greens Suite 918, Julieview, UT 62037",PE,"Production assistant, radio",165958.43,False
+C002,Ann Reid,1958-09-12,763-83-3179,"22992 Shannon Drive Apt. 810, Englishborough, DE 16501",LT,Community education officer,131644.02,False
+C003,Larry Williams,1986-02-21,384-40-1661,"Unit 6841 Box 4504, DPO AA 45020",KH,Chiropodist,124620.73,True
+C004,Anthony Jackson,1994-08-21,330-45-4949,"13186 Michael Rapids Suite 060, Stephanieberg, AR 30131",ME,Naval architect,115223.28,True
+C005,Michael Dunlap,1964-08-24,605-75-6978,"5900 Thomas Green, Port Michaelfort, NE 35972",PG,Audiological scientist,32829.88,False
+C006,Peggy Bailey,1960-10-23,270-20-5508,"8857 Wilson Extensions Suite 793, East Paulafort, HI 33834",DE,Garment/textile technologist,178418.59,False
+C007,Patrick Moore,1986-02-24,440-17-5406,"589 Taylor Light Suite 847, Newtonville, IA 46297",LV,Catering manager,28576.29,False
+C008,Timothy Jones,1950-10-26,486-02-3962,"37333 Kenneth Manor Apt. 128, Foxshire, MA 72095",FJ,Hydrographic surveyor,157459.75,True
+C009,Victoria Hayden,1981-11-21,012-99-4150,"2079 Carrie Coves Suite 079, Atkinschester, MS 57070",HU,Fish farm manager,101047.36,True
+C010,Christine Barnett,1963-08-26,645-90-8063,"964 Ryan Light Apt. 173, East Dominiquestad, NM 04985",LI,Further education lecturer,48469.87,True
+C011,Brandon Adams,1962-01-20,510-57-5829,"797 Marquez Street Apt. 234, New Tony, HI 99825",BY,"Scientist, clinical (histocompatibility and immunogenetics)",95797.51,True
+C012,Edwin Hayes,2005-08-25,056-68-4771,"1333 Davis Courts Suite 927, Amyfort, NM 78472",HR,"Nurse, learning disability",44163.44,True
+C013,Susan Young,1951-04-29,767-27-5127,"33225 Cannon Greens, New Crystalside, SD 97674",FJ,Education administrator,193587.31,False
+C014,Benjamin Schmitt,1965-04-12,496-08-6864,"73036 Kristine Vista Apt. 426, New Susanmouth, AR 89336",ME,Chartered legal executive (England and Wales),79804.92,False
+C015,Jason Bryant,1957-03-29,119-97-9816,"6020 Scott Well Apt. 811, Kevinberg, UT 32987",PL,Television floor manager,126372.87,True
+C016,Katherine Payne,1956-01-07,491-56-0385,"017 Ashley Lodge, West Carlosfurt, WV 47409",GB,Forensic psychologist,88936.55,False
+C017,Alicia Warren,2002-09-17,388-52-1420,"50159 Farley Islands, Mendozamouth, OH 03659",BH,Astronomer,171571.51,False
+C018,Mary Roth,2002-01-24,275-83-0849,"1137 Michael Parkways Suite 616, Lake Jamesport, NY 75265",VC,Commercial horticulturist,33054.73,False
+C019,Barbara Frye,1973-10-25,124-15-4290,"576 Crawford Lakes, Christophermouth, IL 74100",DE,Personnel officer,37238.58,True
+C020,Brian Harrington,1960-11-26,324-45-0138,"250 Stein Spring, Jonathanhaven, LA 54035",DZ,Magazine features editor,23961.77,True
+C021,Angela Williams,1960-02-27,242-44-8832,"8185 Tracy Field Apt. 158, Danabury, NV 77385",WS,"Engineer, chemical",31049.89,True
+C022,Gary Johnson,1986-09-28,094-37-0609,"3151 Anthony Via, Robertsonland, PA 37366",JM,"Designer, blown glass/stained glass",171780.05,False
+C023,James Barron,1965-11-07,269-64-3312,"2281 Rasmussen Springs Suite 036, West Bobby, WY 15567",VN,"Therapist, sports",149819.79,False
+C024,Teresa Roberts,1988-06-28,837-84-5027,"0092 Reynolds Station Apt. 451, North Karenfurt, WA 29498",KG,Video editor,63535.58,True
+C025,Dennis George,1974-10-11,756-05-1076,"93763 Angela Forks, Friedmanside, NJ 47197",BE,Retail merchandiser,120875.14,False
+C026,Travis Roth,1960-12-16,857-13-6194,"687 Turner Spur, Brianaberg, NY 74146",SK,Podiatrist,194200.33,True
+C027,Deanna Smith,2003-12-11,290-18-0119,"27949 Ashley Square, Alexisberg, TX 45456",JO,Press sub,110039.11,True
+C028,Jonathan Saunders,1985-03-21,517-50-3402,"29093 Patel Harbors, Prestonside, VT 87547",MY,Clinical embryologist,71305.52,True
+C029,Stephen Zimmerman,1971-12-24,581-94-9490,"USCGC Booker, FPO AE 13413",DE,"Development worker, community",34959.82,False
+C030,Nancy Watkins,2000-11-16,783-13-1640,"974 Brian Common, North Bryanview, IL 75280",PH,General practice doctor,113917.18,True
+C031,William Rogers,1969-11-18,473-65-5833,"865 James Field, Allenshire, AL 19331",BY,Agricultural engineer,23132.38,True
+C032,Seth Marquez,1963-08-10,778-23-7684,"0088 Elizabeth Spurs Apt. 842, Lake Anthony, AR 32393",EE,Air broker,20645.44,True
+C033,Allison Sims,1964-04-05,080-48-4400,"USS Howard, FPO AA 86162",ET,Hospital pharmacist,62913.86,False
+C034,Anita Johnson,1988-03-30,692-96-1399,"4990 Heath Cove, Goodmanhaven, NC 55083",NE,Health service manager,103165.44,True
+C035,Amy Turner,1959-11-27,529-42-4713,"1299 James Path Apt. 177, Hayesfurt, PA 94270",EG,"Surveyor, planning and development",116077.47,False
+C036,Amanda Compton,1966-12-30,634-52-9610,"7653 Eric Wells Suite 599, Jasontown, AL 90864",ER,Gaffer,163933.93,True
+C037,Raymond Rios,2003-04-09,249-38-2700,"97742 Flowers Street, Casebury, WI 93997",LB,"Designer, multimedia",88586.09,True
+C038,Joseph Mccarthy,1990-07-07,030-61-6029,"597 Carl Mount Suite 395, East Michelleberg, NY 05176",GR,"Scientist, clinical (histocompatibility and immunogenetics)",189280.48,True
+C039,Christopher Palmer,2002-03-22,775-40-7691,"60807 Weiss Springs, Leeborough, LA 05674",LS,Microbiologist,29966.45,True
+C040,Robert Davila,1997-03-15,732-15-8602,"81983 Tracy Corners, Myerstown, AL 09901",LV,Risk manager,157931.89,False
+C041,Susan Williams,1996-03-18,437-02-6022,"7712 Melissa Inlet Suite 906, South Donnaview, IA 53857",ZA,Research scientist (medical),24881.39,True
+C042,Jessica Johnson,2002-09-30,809-34-7717,"PSC 1642, Box 5635, APO AE 06591",NP,"Designer, textile",102281.4,False
+C043,Kayla Taylor,1954-01-10,045-92-9805,"63170 Nielsen Plaza, Thompsonfort, NM 09993",VE,"Designer, industrial/product",165356.24,False
+C044,Brian Hogan,2001-02-11,228-54-9185,"89484 David Coves Apt. 854, West Christophermouth, OK 66814",LS,Waste management officer,106586.28,True
+C045,Jessica Finley,1963-02-02,437-03-8227,"413 Patel Walk, Garciafurt, OH 40827",NE,Commercial/residential surveyor,78717.49,True
+C046,Susan Rodriguez,1964-02-17,538-79-9452,"458 Wheeler Avenue, West Angel, MD 94853",TH,Chief Executive Officer,181093.43,False
+C047,Ashley Freeman,1994-06-09,545-58-4414,"6479 Courtney Lights, South Victor, RI 26050",ZA,Horticultural therapist,24953.67,False
+C048,Aaron Flores,1952-01-16,725-72-4703,"USCGC Henderson, FPO AE 62035",TG,"Research officer, political party",153684.24,False
+C049,Joseph Meyer,1952-10-05,496-69-8634,"34127 Amanda Isle, South Victoriabury, PA 79856",NP,Research scientist (medical),55386.77,True
+C050,Kimberly Rivers,1986-12-12,675-24-8744,"49644 Hernandez Orchard Apt. 696, Floreschester, WA 82428",JP,Regulatory affairs officer,149331.02,False
+C051,Tracey Cain,1980-06-04,384-92-2656,"9539 Marquez Shoal Suite 535, Port Thomasfort, NE 57886",UA,Town planner,88307.97,False
+C052,Dr. Susan Olson,1971-09-26,710-77-8177,"04602 Jeremy Inlet Apt. 904, Lake Danaton, AK 55810",SZ,Hotel manager,104762.5,True
+C053,Dale Peters,1957-10-27,137-36-6007,"906 Vargas Passage, Port Cindy, AR 31594",TW,Personal assistant,89508.27,True
+C054,Stephanie Logan,1962-03-30,239-23-8287,"4805 Michael Inlet Suite 019, Chadmouth, ND 38722",CD,Chartered management accountant,65629.45,True
+C055,Nicholas Barrett MD,1991-01-05,882-48-2042,"USCGC Jenkins, FPO AP 75997",BS,Manufacturing systems engineer,64571.47,False
+C056,Vanessa Jones,1994-11-24,572-16-7788,"32630 Kevin Lock, Nathanmouth, NM 32176",NG,Firefighter,26755.24,True
+C057,Melvin Miller,1999-11-06,738-57-9663,"7034 Terri Viaduct, Lake Jamie, NV 53283",IQ,Geochemist,117165.12,False
+C058,Angela Marshall,1979-12-19,188-21-9488,"6242 Julia Plains Suite 514, Lake Amanda, IN 41779",UZ,Psychotherapist,142265.75,False
+C059,Paul Chan,1982-12-12,281-83-3340,"300 Brenda Crossroad, Vanessaville, NJ 76206",CL,Occupational psychologist,128878.5,True
+C060,Alison Lambert,1956-05-05,627-74-9557,"690 Melissa Crest Suite 445, New Kevinport, NM 97230",LI,Theatre director,153591.98,True
+C061,Renee Reeves,1999-12-24,851-33-2451,"676 Shelly Ferry Suite 479, New Cindy, TN 46683",GY,"Surveyor, quantity",96431.19,True
+C062,Brian Bell,1988-02-18,201-11-8634,"638 Chelsea Mountain Suite 446, South Shawnstad, GA 86057",GA,Astronomer,129982.82,False
+C063,Kathy Flores,2007-08-25,521-10-4352,"710 William Brooks, Lake Mark, RI 19157",PT,"Engineer, land",43494.72,False
+C064,Brandon Evans,1950-03-12,197-15-3952,"8500 Lawson Run, Port Andrea, SD 14318",BS,"Pharmacist, hospital",36684.9,False
+C065,Kevin Webb,2003-03-26,424-97-0020,"7057 Davidson Camp Suite 627, Gilmoreburgh, DC 65781",JM,"Therapist, speech and language",34450.15,True
+C066,Valerie Choi,1973-02-10,058-09-9515,"1670 Rodriguez Tunnel, Robertshaven, SD 65037",JM,Investment analyst,193852.85,True
+C067,Paige Jackson,1999-02-09,097-61-0008,"42373 Coleman Freeway Suite 877, New Shirley, MO 77663",PG,Chief Operating Officer,147843.23,False
+C068,Erik Anderson,1973-09-12,898-02-3927,"00635 Virginia Key, Gordontown, MS 56730",MZ,Newspaper journalist,180341.4,False
+C069,Evan Arias,1968-08-15,057-15-7313,"209 Obrien Lodge Apt. 533, Hayesfort, SD 23910",GD,Toxicologist,135782.85,True
+C070,Jerry Serrano,1999-04-11,174-21-1466,"173 Kevin Garden, South Chelsey, CT 12100",BJ,Administrator,102189.6,False
+C071,Angelica Mclaughlin,1960-06-09,541-24-4057,"3550 Richard Circle Suite 631, North Tonychester, ME 11418",EE,"Engineer, land",154325.89,False
+C072,Elizabeth Cabrera MD,1976-08-22,787-73-5727,"1379 Ryan Vista, Marialand, IN 49303",GD,"Scientist, research (physical sciences)",50518.93,False
+C073,Aaron Gallagher,1952-05-30,027-97-6996,"Unit 6931 Box 8782, DPO AA 41639",ST,Landscape architect,190785.93,False
+C074,Jennifer Cox,1990-04-26,088-57-0832,"1589 Hayden Village, Nathanbury, IL 80702",LY,Personnel officer,36416.91,True
+C075,Tyler Mccullough,1957-04-12,564-62-3428,"93738 Jackson Trafficway Apt. 780, Rossport, CO 22556",AL,"Nurse, mental health",70302.41,True
+C076,Maurice Atkinson,1993-04-03,560-52-7821,"668 Rhodes Freeway Suite 298, Lake Christina, MS 64083",TM,Clinical psychologist,159795.15,True
+C077,Crystal Pena,1996-07-09,141-38-5154,"8840 Lacey Mountain Suite 448, South Amandashire, AR 06832",TL,Public librarian,67506.13,True
+C078,Thomas Woods,1987-03-03,396-09-7682,"38666 Harrison Union, New Darryl, TN 72497",US,"Nurse, children's",147295.58,False
+C079,Zoe Harrell,1992-08-14,732-35-7127,"USNS Mcintosh, FPO AE 65590",ET,"Education officer, environmental",24207.03,True
+C080,Bradley Drake,1983-12-07,602-07-1417,"PSC 5952, Box 0587, APO AP 63978",CL,Town planner,175939.8,False
+C081,Nichole Bond,1979-06-09,131-49-6289,"USNV Rodriguez, FPO AE 53022",CL,Psychiatric nurse,80721.07,True
+C082,Mark Rivera,1990-11-12,708-82-3812,"11417 Morris Burgs Apt. 598, West Stacybury, AR 19366",CZ,Games developer,51272.66,True
+C083,Lauren Craig,1966-07-06,302-65-1757,"2448 Tonya Mews, New Ashleyton, VT 37358",ER,"Designer, furniture",152952.91,False
+C084,John Mcgee,2006-12-14,295-99-9304,"3549 Sherry Avenue, North Andrea, WA 69433",AT,"Psychotherapist, dance movement",75072.97,True
+C085,Kristi Campos,2001-02-05,207-29-6449,"77576 Joseph Glens Suite 979, South Jennifer, OH 89482",CY,Diplomatic Services operational officer,106803.78,True
+C086,Deborah Flores,1986-02-07,826-67-2402,"USCGC Pittman, FPO AE 69287",MG,Industrial buyer,39741.04,True
+C087,Peter Gates,1981-02-08,413-89-7933,"PSC 6966, Box 6557, APO AE 52948",FJ,Communications engineer,143292.45,True
+C088,Tonya Parsons,1991-04-25,300-29-4407,"PSC 0495, Box 8240, APO AA 20522",MV,Chief Strategy Officer,127739.08,True
+C089,Bryan Grimes,1950-06-06,386-49-5825,"654 Madeline Junction, New Emilyborough, NC 40041",BF,"Scientist, audiological",31294.93,True
+C090,Nicholas Chavez,1955-10-12,382-08-6215,"642 Gail Prairie Suite 046, East Edwardhaven, OK 95256",IE,English as a foreign language teacher,180908.04,False
+C991,Young Test,2007-07-09,YOUNG001,1 Edge Street,US,Student,0.0,False
+C992,Elder Test,1949-12-31,ELDER001,2 Edge Street,US,Retired,15000.0,False
+C993,High Earner,1970-01-01,HIGHINC001,99 Rich Ave,GB,CEO,1000000.0,True
+C994,No Income,1985-05-05,ZEROINC001,Unemployed Lane,CA,Unemployed,0.0,False
+C995,李小龙,1992-08-08,CHN001,8 Beijing Road,CN,Actor,50000.0,False
+C996,No Address,1999-09-09,NOADDR001,,IN,Freelancer,30000.0,False
+C997,Duplicate One,1980-03-03,DUPL001,123 Same Street,US,Engineer,70000.0,False
+C998,Duplicate Two,1981-04-04,DUPL001,456 Other Street,US,Doctor,120000.0,True
+C999,Test@User#1!,1995-12-12,SPEC001,Special Chars Blvd,FR,Designer,45000.0,False
+C1000,Low Income PEP,1975-06-06,PEPLOW001,Govt Housing,NG,Local Politician,5000.0,True
